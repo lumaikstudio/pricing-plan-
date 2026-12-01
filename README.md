@@ -20,7 +20,7 @@ The goal was to create a clean interface with clear pricing information, well-or
 
 - HTML
 - CSS
-- JavaScript
+
 
 
 
